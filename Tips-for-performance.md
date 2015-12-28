@@ -1,4 +1,4 @@
-+ Exclude your AV (I'm looking at you, Essentials) from real-time scanning your AA2 play & maker folders, slows down your computer dramatically since this program writes at least 40MB of data per second to disk
++ If you have an SSD, exclude your AV (I'm looking at you, Essentials) from real-time scanning your AA2 play & maker folders, slows down your computer dramatically since this program writes at least 40MB of data per second to disk
 
 + If you have multiple HDDs, place AA2Install on a different *physical* drive than the one that has AA2Installed on it to avoid the disk head moving back and forth
 
