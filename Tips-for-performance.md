@@ -4,4 +4,4 @@
 
 + Similarly, if you have it installed on a HDD defrag your disk regularly, should be without saying
 
-+ If you have an SSD, this isn't so much as a tip for performance but enable [NTFS Compression](http://www.howtogeek.com/133264/how-to-use-ntfs-compression-and-when-you-might-want-to/) for your AA2 data folder, saves me 15GB of space
++ Enable [NTFS Compression](http://www.howtogeek.com/133264/how-to-use-ntfs-compression-and-when-you-might-want-to/) for your AA2 data folder, useful for normal HDDs for faster disk access and SSDs for less space usage (saves me 15GB)
